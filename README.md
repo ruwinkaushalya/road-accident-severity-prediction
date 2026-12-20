@@ -1,4 +1,4 @@
-# 🇱🇰 Sri Lanka Road Accident Severity Prediction
+# Road Accident Severity Prediction
 
 A machine learning project that analyses Sri Lankan road accident data and predicts accident severity as **Minor**, **Serious**, or **Fatal**. The project includes data exploration, preprocessing, feature engineering, unsupervised analysis, supervised model comparison, hyperparameter tuning, and an interactive Streamlit application.
 
