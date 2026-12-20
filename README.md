@@ -222,7 +222,7 @@ The repository includes charts generated during the analysis.
 
 ### Grid Search Results
 
-![Grid search results](chart_19_gridsearch.png)
+![Grid search results](chart_19_gridsearch)
 
 > The chart filenames above follow the image files included in the supplied project archive. Keep the images in the repository root for these links to work.
 
@@ -320,17 +320,6 @@ Open that address in your web browser.
 6. Review the predicted severity category and the confidence information displayed by the application, when available.
 
 The application uses the saved model and preprocessing artifacts in the `model/` folder. If those files are missing or incompatible, the prediction may fail.
-
-## 🗃️ Dataset and Large File Notes
-
-The supplied project archive contains two particularly large files:
-
-- `Accident_Information.csv` (approximately 672.77 MB)
-- `Vehicle_Information.csv` (approximately 614.57 MB)
-
-GitHub blocks ordinary Git files larger than 100 MB, and GitHub's browser upload has a smaller per-file limit. Do not attempt to upload these large files as ordinary repository files.
-
-Keep them locally or host them in an appropriate dataset storage location, then document the download instructions here. The saved model metadata identifies `sl_accident_final.csv` as the dataset file associated with the saved model. Check that this file is included in the repository if you intend to reproduce the notebook workflow.
 
 ## 📸 Application Screenshots
 
