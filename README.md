@@ -174,55 +174,55 @@ The repository includes charts generated during the analysis.
 
 ### Accident Severity by District
 
-![Severity by district](chart_05_severity_by_district.png)
+![Severity by district](charts/chart_05_severity_by_district.png)
 
 ### Accident Severity by Time
 
-![Severity by time](chart_06_severity_by_time.png)
+![Severity by time](charts/chart_06_severity_by_time.png)
 
 ### Severity by Vehicle Type
 
-![Severity by vehicle type](chart_07_severity_by_vehicle_type.png)
+![Severity by vehicle type](charts/chart_07_severity_by_vehicle_type.png)
 
 ### Severity by Road Surface
 
-![Severity by road surface](chart_08_severity_by_road_surface.png)
+![Severity by road surface](charts/chart_08_severity_by_road_surface.png)
 
 ### Severity by Weather
 
-![Severity by weather](chart_09_severity_by_weather.png)
+![Severity by weather](charts/chart_09_severity_by_weather.png)
 
 ### Feature Importance
 
-![Feature importance](chart_12_feature_importance.png)
+![Feature importance](charts/chart_12_feature_importance.png)
 
 ### PCA Analysis
 
-![PCA analysis](chart_13_pca.png)
+![PCA analysis](charts/chart_13_pca.png)
 
 ### K-Means Clustering
 
-![K-Means clustering](chart_14_kmeans.png)
+![K-Means clustering](charts/chart_14_kmeans.png)
 
 ### Model Comparison
 
-![Model comparison](chart_15_model_comparison.png)
+![Model comparison](charts/chart_15_model_comparison.png)
 
 ### Confusion Matrices
 
-![Confusion matrices](chart_16_confusion_matrices.png)
+![Confusion matrices](charts/chart_16_confusion_matrices.png)
 
 ### Classification Report
 
-![Classification report](chart_17_classification_report.png)
+![Classification report](charts/chart_17_classification_report.png)
 
 ### ROC-AUC Analysis
 
-![ROC-AUC analysis](chart_18_roc_auc.png)
+![ROC-AUC analysis](charts/chart_18_roc_auc.png)
 
 ### Grid Search Results
 
-![Grid search results](chart_19_gridsearch)
+![Grid search results](charts/chart_19_gridsearch)
 
 > The chart filenames above follow the image files included in the supplied project archive. Keep the images in the repository root for these links to work.
 
