@@ -170,7 +170,7 @@ The repository includes charts generated during the analysis.
 
 ### Accident Severity Distribution
 
-![Accident severity distribution](chart_01_severity_distribution.png)
+![Accident severity distribution](charts/chart_01_severity_distribution.png)
 
 ### Accident Severity by District
 
